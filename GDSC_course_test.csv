@@ -1,0 +1,4 @@
+Course_ID,Course_Title,AM (Analysis Methods),AA (Algorithms and Applications),DM (Data Management),Foundations,Applications,Electives,Description,Category_Label,Credits,Canonical_URL,Keywords,Offered_Terms,Instructor,Prerequisites,Department,Last_Updated
+ASTRO 416,Data Science for Astrophysicists,,,,FALSE,TRUE,FALSE,,,,,,,,,,
+BIOINF 527,Introduction to Bioinformatics and Computational Biology ,,AA,,FALSE,TRUE,FALSE,,,,,,,,,,
+BIOINF 580,Introduction to Signal Processing and Machine Learning in Biomedical Sciences,AM,AA,,TRUE,TRUE,FALSE,,,,,,,,,,
